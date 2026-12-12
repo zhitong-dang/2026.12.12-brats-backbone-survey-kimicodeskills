@@ -1,0 +1,86 @@
+% 图3 CNN 骨干结构（xelatex + TikZ 编译）
+\documentclass[border=10pt]{standalone}
+\usepackage{xeCJK}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds}
+\setCJKmainfont{Microsoft YaHei}
+\setmainfont{Arial}
+\definecolor{cnn}{RGB}{0,114,178}
+\definecolor{cnnlight}{RGB}{232,243,250}
+\definecolor{cnnmid}{RGB}{198,226,243}
+\definecolor{arrowg}{RGB}{107,114,128}
+\definecolor{segg}{RGB}{0,158,115}
+
+\begin{document}
+\begin{tikzpicture}[
+  enc/.style={trapezium, shape border rotate=180, draw=cnn, line width=1pt,
+              fill=cnnlight, minimum height=1.15cm, align=center, font=\small},
+  dec/.style={trapezium, shape border rotate=180, draw=cnn, line width=1pt,
+              fill=cnnlight, minimum height=1.15cm, align=center, font=\small},
+  arr/.style={-{Stealth[length=3mm]}, line width=1.2pt, draw=arrowg},
+  skip/.style={-{Stealth[length=2.5mm]}, line width=0.9pt, draw=arrowg, dashed},
+  thumb/.style={inner sep=0pt, draw=arrowg!60, line width=0.4pt},
+  lbl/.style={font=\scriptsize, text=arrowg, align=center},
+  stage/.style={font=\bfseries\small, text=cnn!80!black},
+]
+% ---- 输入：四模态缩略图 ----
+\node[thumb] (t1)   at (0,4.2)   {\includegraphics[width=1.5cm]{../assets/t1.png}};
+\node[thumb] (t1ce) at (1.85,4.2) {\includegraphics[width=1.5cm]{../assets/t1ce.png}};
+\node[thumb] (t2)   at (3.7,4.2)  {\includegraphics[width=1.5cm]{../assets/t2.png}};
+\node[thumb] (flair) at (5.55,4.2) {\includegraphics[width=1.5cm]{../assets/flair.png}};
+\node[lbl] at (0,3.28) {T1};
+\node[lbl] at (1.85,3.28) {T1ce};
+\node[lbl] at (3.7,3.28) {T2};
+\node[lbl] at (5.55,3.28) {FLAIR};
+\node[lbl] at (2.78,2.55) {多模态 MRI 体数据};
+
+% ---- 编码器（倒梯形，逐级收窄）----
+\node[enc, minimum width=3.1cm] (E1) at (8.1,4.6) {卷积块 1};
+\node[enc, minimum width=2.5cm, fill=cnnmid] (E2) at (9.6,3.0) {卷积块 2};
+\node[enc, minimum width=1.9cm, fill=cnn!35] (E3) at (11.3,1.4) {卷积块 3};
+\node[enc, minimum width=1.5cm, fill=cnn!70, text=white] (B) at (13.4,-0.1) {瓶颈层};
+
+% ---- 解码器（正梯形，逐级放宽）----
+\node[dec, minimum width=1.9cm, fill=cnn!35] (D3) at (16.1,1.4) {上采样块 3};
+\node[dec, minimum width=2.5cm, fill=cnnmid] (D2) at (17.8,3.0) {上采样块 2};
+\node[dec, minimum width=3.1cm] (D1) at (19.5,4.6) {上采样块 1};
+
+% ---- 主流箭头 ----
+\draw[arr] (6.55,4.2) -- (E1.west);
+\draw[arr] (E1.south east) -- (E2.north west);
+\draw[arr] (E2.south east) -- (E3.north west);
+\draw[arr] (E3.south east) -- (B.north west);
+\draw[arr] (B.north east) -- (D3.south west);
+\draw[arr] (D3.north east) -- (D2.south west);
+\draw[arr] (D2.north east) -- (D1.south west);
+
+% ---- 跳跃连接 ----
+\draw[skip] (E1.east) -- (D1.west);
+\draw[skip] (E2.east) -- (D2.west);
+\draw[skip] (E3.east) -- (D3.west);
+
+% ---- 输出 ----
+\draw[arr] (D1.east) -- (22.7,4.6);
+\node[thumb, draw=segg!70] (out) at (23.6,4.6) {\includegraphics[width=1.7cm]{../assets/seg_overlay.png}};
+\node[lbl] at (23.6,3.55) {分割图（ET/WT/TC）};
+
+% ---- 背景分区 ----
+\begin{scope}[on background layer]
+\node[draw=cnn!50, dashed, rounded corners=6pt, inner sep=10pt,
+      fit=(E1)(E3), fill=cnn!6] (encbox) {};
+\node[stage] at (encbox.north) [yshift=2pt] {编码器（下采样）};
+\node[draw=cnn!50, dashed, rounded corners=6pt, inner sep=10pt,
+      fit=(D1)(D3), fill=cnn!6] (decbox) {};
+\node[stage] at (decbox.north) [yshift=2pt] {解码器（上采样）};
+\end{scope}
+
+% ---- 图例 ----
+\node[enc, minimum width=1.1cm, minimum height=0.7cm, font=\scriptsize] (lg1) at (7.6,-1.4) {};
+\node[lbl, right=4pt of lg1] {卷积/上采样块};
+\draw[arr] (10.6,-1.4) -- (11.5,-1.4);
+\node[lbl] at (12.6,-1.4) {数据流};
+\draw[skip] (13.7,-1.4) -- (14.6,-1.4);
+\node[lbl] at (15.9,-1.4) {跳跃连接};
+\end{tikzpicture}
+\end{document}

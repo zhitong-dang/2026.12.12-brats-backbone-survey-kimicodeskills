@@ -1,0 +1,8 @@
+# LaTeX 编译中间产物
+figures/tikz/*.aux
+figures/tikz/*.log
+figures/tikz/*.pdf
+
+# 审查预览与缓存
+figures/.preview/
+__pycache__/

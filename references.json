@@ -1,0 +1,1122 @@
+{
+ "unet": {
+  "status": "ok",
+  "doi": "10.1007/978-3-319-24574-4_28",
+  "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+  "year": 2015,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Ronneberger Olaf",
+   "Fischer Philipp",
+   "Brox Thomas"
+  ],
+  "cited_by": 66569,
+  "pages": "234-241"
+ },
+ "unet3d": {
+  "query": "3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation",
+  "doi": "10.1007/978-3-319-46723-8_49",
+  "year": 2016,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Çiçek Özgün",
+   "Abdulkadir Ahmed",
+   "Lienkamp Soeren S.",
+   "Brox Thomas",
+   "Ronneberger Olaf"
+  ],
+  "cited_by": 5092,
+  "pages": "424-432"
+ },
+ "vnet": {
+  "query": "V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation",
+  "doi": "10.1109/3dv.2016.79",
+  "year": 2016,
+  "container": "2016 Fourth International Conference on 3D Vision (3DV)",
+  "type": "proceedings-article",
+  "authors": [
+   "Milletari Fausto",
+   "Navab Nassir",
+   "Ahmadi Seyed-Ahmad"
+  ],
+  "cited_by": 9433,
+  "pages": "565-571"
+ },
+ "deepmedic": {
+  "query": "Efficient multi-scale 3D CNN with fully connected CRF for accurate brain lesion segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Efficient multi-scale 3D CNN with fully connected CRF for accurate brain lesion segmentation",
+  "doi": "10.1016/j.media.2016.10.004",
+  "year": 2017,
+  "container": "Medical Image Analysis",
+  "type": "journal-article",
+  "authors": [
+   "Kamnitsas Konstantinos",
+   "Ledig Christian",
+   "Newcombe Virginia F.J.",
+   "Simpson Joanna P.",
+   "Kane Andrew D.",
+   "Menon David K.",
+   "Rueckert Daniel",
+   "Glocker Ben"
+  ],
+  "cited_by": 3130,
+  "volume": "36",
+  "pages": "61-78"
+ },
+ "resnet": {
+  "query": "Deep Residual Learning for Image Recognition",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Deep Residual Learning for Image Recognition",
+  "doi": "10.1109/cvpr.2016.90",
+  "year": 2016,
+  "container": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "authors": [
+   "He Kaiming",
+   "Zhang Xiangyu",
+   "Ren Shaoqing",
+   "Sun Jian"
+  ],
+  "cited_by": 183507,
+  "pages": "770-778"
+ },
+ "densenet": {
+  "status": "ok",
+  "doi": "10.1109/cvpr.2017.243",
+  "title": "Densely Connected Convolutional Networks",
+  "year": 2017,
+  "container": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "authors": [
+   "Huang Gao",
+   "Liu Zhuang",
+   "Van Der Maaten Laurens",
+   "Weinberger Kilian Q."
+  ],
+  "cited_by": 36049,
+  "pages": "2261-2269"
+ },
+ "fcn": {
+  "status": "ok",
+  "doi": "10.1109/cvpr.2015.7298965",
+  "title": "Fully convolutional networks for semantic segmentation",
+  "year": 2015,
+  "container": "2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "authors": [
+   "Long Jonathan",
+   "Shelhamer Evan",
+   "Darrell Trevor"
+  ],
+  "cited_by": 29542,
+  "pages": "3431-3440"
+ },
+ "alexnet": {
+  "query": "ImageNet Classification with Deep Convolutional Neural Networks",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "ImageNet classification with deep convolutional neural networks",
+  "doi": "10.1145/3065386",
+  "year": 2017,
+  "container": "Communications of the ACM",
+  "type": "journal-article",
+  "authors": [
+   "Krizhevsky Alex",
+   "Sutskever Ilya",
+   "Hinton Geoffrey E."
+  ],
+  "cited_by": 33529,
+  "volume": "60",
+  "issue": "6",
+  "pages": "84-90"
+ },
+ "deeplabv3p": {
+  "query": "Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation",
+  "doi": "10.1007/978-3-030-01234-2_49",
+  "year": 2018,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Chen Liang-Chieh",
+   "Zhu Yukun",
+   "Papandreou George",
+   "Schroff Florian",
+   "Adam Hartwig"
+  ],
+  "cited_by": 11816,
+  "pages": "833-851"
+ },
+ "nnunet": {
+  "query": "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation",
+  "doi": "10.1038/s41592-020-01008-z",
+  "year": 2020,
+  "container": "Nature Methods",
+  "type": "journal-article",
+  "authors": [
+   "Isensee Fabian",
+   "Jaeger Paul F.",
+   "Kohl Simon A. A.",
+   "Petersen Jens",
+   "Maier-Hein Klaus H."
+  ],
+  "cited_by": 11225,
+  "volume": "18",
+  "issue": "2",
+  "pages": "203-211"
+ },
+ "mednext": {
+  "query": "MedNeXt: Transformer-driven Scaling of ConvNets for Medical Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "MedNeXt: Transformer-Driven Scaling of ConvNets for Medical Image Segmentation",
+  "doi": "10.1007/978-3-031-43901-8_39",
+  "year": 2023,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Roy Saikat",
+   "Koehler Gregor",
+   "Ulrich Constantin",
+   "Baumgartner Michael",
+   "Petersen Jens",
+   "Isensee Fabian",
+   "Jäger Paul F.",
+   "Maier-Hein Klaus H."
+  ],
+  "cited_by": 438,
+  "pages": "405-415"
+ },
+ "transformer_attn": {
+  "status": "ok",
+  "arxiv_id": "1706.03762",
+  "doi": "10.48550/arXiv.1706.03762",
+  "title": "Attention Is All You Need",
+  "year": 2017,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Ashish Vaswani",
+   "Noam Shazeer",
+   "Niki Parmar",
+   "Jakob Uszkoreit",
+   "Llion Jones",
+   "Aidan N. Gomez",
+   "Lukasz Kaiser",
+   "Illia Polosukhin"
+  ]
+ },
+ "swin": {
+  "query": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+  "doi": "10.1109/iccv48922.2021.00986",
+  "year": 2021,
+  "container": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "type": "proceedings-article",
+  "authors": [
+   "Liu Ze",
+   "Lin Yutong",
+   "Cao Yue",
+   "Hu Han",
+   "Wei Yixuan",
+   "Zhang Zheng",
+   "Lin Stephen",
+   "Guo Baining"
+  ],
+  "cited_by": 33351,
+  "pages": "9992-10002"
+ },
+ "unetr": {
+  "query": "UNETR: Transformers for 3D Medical Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "UNETR: Transformers for 3D Medical Image Segmentation",
+  "doi": "10.1109/wacv51458.2022.00181",
+  "year": 2022,
+  "container": "2022 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+  "type": "proceedings-article",
+  "authors": [
+   "Hatamizadeh Ali",
+   "Tang Yucheng",
+   "Nath Vishwesh",
+   "Yang Dong",
+   "Myronenko Andriy",
+   "Landman Bennett",
+   "Roth Holger R.",
+   "Xu Daguang"
+  ],
+  "cited_by": 3383,
+  "pages": "1748-1758"
+ },
+ "swinunetr": {
+  "query": "Swin UNETR: Swin Transformers for Semantic Segmentation of Brain Tumors in MRI Images",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Swin UNETR: Swin Transformers for Semantic Segmentation of Brain Tumors in MRI Images",
+  "doi": "10.1007/978-3-031-08999-2_22",
+  "year": 2022,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Hatamizadeh Ali",
+   "Nath Vishwesh",
+   "Tang Yucheng",
+   "Yang Dong",
+   "Roth Holger R.",
+   "Xu Daguang"
+  ],
+  "cited_by": 2101,
+  "pages": "272-284"
+ },
+ "transbts": {
+  "query": "TransBTS: Multimodal Brain Tumor Segmentation Using Transformer",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "TransBTS: Multimodal Brain Tumor Segmentation Using Transformer",
+  "doi": "10.1007/978-3-030-87193-2_11",
+  "year": 2021,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Wang Wenxuan",
+   "Chen Chen",
+   "Ding Meng",
+   "Yu Hong",
+   "Zha Sen",
+   "Li Jiangyun"
+  ],
+  "cited_by": 933,
+  "pages": "109-119"
+ },
+ "cotr": {
+  "query": "CoTr: Efficiently Bridging CNN and Transformer for 3D Medical Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "CoTr: Efficiently Bridging CNN and Transformer for 3D Medical Image Segmentation",
+  "doi": "10.1007/978-3-030-87199-4_16",
+  "year": 2021,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Xie Yutong",
+   "Zhang Jianpeng",
+   "Shen Chunhua",
+   "Xia Yong"
+  ],
+  "cited_by": 588,
+  "pages": "171-180"
+ },
+ "unetrpp": {
+  "query": "UNETR++: Delving into Efficient and Accurate 3D Medical Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "UNETR++: Delving Into Efficient and Accurate 3D Medical Image Segmentation",
+  "doi": "10.1109/tmi.2024.3398728",
+  "year": 2024,
+  "container": "IEEE Transactions on Medical Imaging",
+  "type": "journal-article",
+  "authors": [
+   "Shaker Abdelrahman",
+   "Maaz Muhammad",
+   "Rasheed Hanoona",
+   "Khan Salman",
+   "Yang Ming-Hsuan",
+   "Shahbaz Khan Fahad"
+  ],
+  "cited_by": 528,
+  "volume": "43",
+  "issue": "9",
+  "pages": "3377-3390"
+ },
+ "swin_pretrain": {
+  "query": "Self-Supervised Pre-Training of Swin Transformers for 3D Medical Image Analysis",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Self-Supervised Pre-Training of Swin Transformers for 3D Medical Image Analysis",
+  "doi": "10.1109/cvpr52688.2022.02007",
+  "year": 2022,
+  "container": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "authors": [
+   "Tang Yucheng",
+   "Yang Dong",
+   "Li Wenqi",
+   "Roth Holger R.",
+   "Landman Bennett",
+   "Xu Daguang",
+   "Nath Vishwesh",
+   "Hatamizadeh Ali"
+  ],
+  "cited_by": 885,
+  "pages": "20698-20708"
+ },
+ "segmamba": {
+  "query": "SegMamba: Long-range Sequential Modeling Mamba for 3D Medical Image Segmentation",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "SegMamba: Long-Range Sequential Modeling Mamba for 3D Medical Image Segmentation",
+  "doi": "10.1007/978-3-031-72111-3_54",
+  "year": 2024,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Xing Zhaohu",
+   "Ye Tian",
+   "Yang Yijun",
+   "Liu Guang",
+   "Zhu Lei"
+  ],
+  "cited_by": 602,
+  "pages": "578-588"
+ },
+ "mae": {
+  "query": "Masked Autoencoders Are Scalable Vision Learners",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Masked Autoencoders Are Scalable Vision Learners",
+  "doi": "10.1109/cvpr52688.2022.01553",
+  "year": 2022,
+  "container": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "authors": [
+   "He Kaiming",
+   "Chen Xinlei",
+   "Xie Saining",
+   "Li Yanghao",
+   "Dollar Piotr",
+   "Girshick Ross"
+  ],
+  "cited_by": 8306,
+  "pages": "15979-15988"
+ },
+ "medsam": {
+  "status": "ok",
+  "doi": "10.1038/s41467-024-44824-z",
+  "title": "Segment anything in medical images",
+  "year": 2024,
+  "container": "Nature Communications",
+  "type": "journal-article",
+  "authors": [
+   "Ma Jun",
+   "He Yuting",
+   "Li Feifei",
+   "Han Lin",
+   "You Chenyu",
+   "Wang Bo"
+  ],
+  "cited_by": 3426,
+  "volume": "15",
+  "issue": "1"
+ },
+ "models_genesis": {
+  "query": "Models Genesis: Generic Autodidactic Models for 3D Medical Image Analysis",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Models Genesis: Generic Autodidactic Models for 3D Medical Image Analysis",
+  "doi": "10.1007/978-3-030-32251-9_42",
+  "year": 2019,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Zhou Zongwei",
+   "Sodha Vatsal",
+   "Rahman Siddiquee Md Mahfuzur",
+   "Feng Ruibin",
+   "Tajbakhsh Nima",
+   "Gotway Michael B.",
+   "Liang Jianming"
+  ],
+  "cited_by": 251,
+  "pages": "384-393"
+ },
+ "brats_scidata": {
+  "query": "Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features",
+  "doi": "10.1038/sdata.2017.117",
+  "year": 2017,
+  "container": "Scientific Data",
+  "type": "journal-article",
+  "authors": [
+   "Bakas Spyridon",
+   "Akbari Hamed",
+   "Sotiras Aristeidis",
+   "Bilello Michel",
+   "Rozycki Martin",
+   "Kirby Justin S.",
+   "Freymann John B.",
+   "Farahani Keyvan"
+  ],
+  "cited_by": 2878,
+  "volume": "4",
+  "issue": "1"
+ },
+ "dice1945": {
+  "query": "Measures of the Amount of Ecologic Association Between Species",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Measures of the Amount of Ecologic Association Between Species",
+  "doi": "10.2307/1932409",
+  "year": 1945,
+  "container": "Ecology",
+  "type": "journal-article",
+  "authors": [
+   "Dice Lee R."
+  ],
+  "cited_by": 10215,
+  "volume": "26",
+  "issue": "3",
+  "pages": "297-302"
+ },
+ "taha_metrics": {
+  "query": "Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool",
+  "doi": "10.1186/s12880-015-0068-x",
+  "year": 2015,
+  "container": "BMC Medical Imaging",
+  "type": "journal-article",
+  "authors": [
+   "Taha Abdel Aziz",
+   "Hanbury Allan"
+  ],
+  "cited_by": 2842,
+  "volume": "15",
+  "issue": "1"
+ },
+ "azad2025": {
+  "query": "Addressing missing modality challenges in MRI images: A comprehensive review",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Addressing Missing Modality Challenges in MRI Images: A Comprehensive Review",
+  "doi": "10.26599/cvm.2025.9450399",
+  "year": 2025,
+  "container": "Computational Visual Media",
+  "type": "journal-article",
+  "authors": [
+   "Azad Reza",
+   "Dehghanmanshadi Mohammad",
+   "Khosravi Nika",
+   "Cohen-Adad Julien",
+   "Merhof Dorit"
+  ],
+  "cited_by": 17,
+  "volume": "11",
+  "issue": "2",
+  "pages": "241-268"
+ },
+ "who_cns5": {
+  "status": "ok",
+  "doi": "10.1093/neuonc/noab106",
+  "title": "The 2021 WHO Classification of Tumors of the Central Nervous System: a summary",
+  "year": 2021,
+  "container": "Neuro-Oncology",
+  "type": "journal-article",
+  "authors": [
+   "Louis David N",
+   "Perry Arie",
+   "Wesseling Pieter",
+   "Brat Daniel J",
+   "Cree Ian A",
+   "Figarella-Branger Dominique",
+   "Hawkins Cynthia",
+   "Ng H K"
+  ],
+  "cited_by": 12322,
+  "volume": "23",
+  "issue": "8",
+  "pages": "1231-1251"
+ },
+ "cbtrus": {
+  "status": "ok",
+  "doi": "10.1093/neuonc/noad149",
+  "title": "CBTRUS Statistical Report: Primary Brain and Other Central Nervous System Tumors Diagnosed in the United States in 2016—2020",
+  "year": 2023,
+  "container": "Neuro-Oncology",
+  "type": "journal-article",
+  "authors": [
+   "Ostrom Quinn T",
+   "Price Mackenzie",
+   "Neff Corey",
+   "Cioffi Gino",
+   "Waite Kristin A",
+   "Kruchko Carol",
+   "Barnholtz-Sloan Jill S"
+  ],
+  "cited_by": 1185,
+  "volume": "25",
+  "issue": "Supplement_4",
+  "pages": "iv1-iv99"
+ },
+ "hemis": {
+  "query": "Hetero-Modal Image Segmentation",
+  "status": "ok",
+  "similarity": 0.918,
+  "title": "HeMIS: Hetero-Modal Image Segmentation",
+  "doi": "10.1007/978-3-319-46723-8_54",
+  "year": 2016,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Havaei Mohammad",
+   "Guizard Nicolas",
+   "Chapados Nicolas",
+   "Bengio Yoshua"
+  ],
+  "cited_by": 264,
+  "pages": "469-477"
+ },
+ "m3ae": {
+  "query": "M3AE: Multimodal representation learning for brain tumor segmentation with missing modalities",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "M3AE: Multimodal Representation Learning for Brain Tumor Segmentation with Missing Modalities",
+  "doi": "10.1609/aaai.v37i2.25253",
+  "year": 2023,
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "type": "journal-article",
+  "authors": [
+   "Liu Hong",
+   "Wei Dong",
+   "Lu Donghuan",
+   "Sun Jinghan",
+   "Wang Liansheng",
+   "Zheng Yefeng"
+  ],
+  "cited_by": 102,
+  "volume": "37",
+  "issue": "2",
+  "pages": "1657-1665"
+ },
+ "robust_ms": {
+  "query": "Robust multimodal brain tumor segmentation via feature disentanglement and gated fusion",
+  "status": "ok",
+  "similarity": 1.0,
+  "title": "Robust Multimodal Brain Tumor Segmentation via Feature Disentanglement and Gated Fusion",
+  "doi": "10.1007/978-3-030-32248-9_50",
+  "year": 2019,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Chen Cheng",
+   "Dou Qi",
+   "Jin Yueming",
+   "Chen Hao",
+   "Qin Jing",
+   "Heng Pheng-Ann"
+  ],
+  "cited_by": 160,
+  "pages": "447-456"
+ },
+ "sam": {
+  "status": "ok",
+  "doi": "10.1109/iccv51070.2023.00371",
+  "title": "Segment Anything",
+  "year": 2023,
+  "container": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "type": "proceedings-article",
+  "authors": [
+   "Kirillov Alexander",
+   "Mintun Eric",
+   "Ravi Nikhila",
+   "Mao Hanzi",
+   "Rolland Chloe",
+   "Gustafson Laura",
+   "Xiao Tete",
+   "Whitehead Spencer"
+  ],
+  "pages": "3992-4003"
+ },
+ "brats_menze": {
+  "status": "ok",
+  "doi": "10.1109/tmi.2014.2377694",
+  "title": "The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS)",
+  "year": 2015,
+  "container": "IEEE Transactions on Medical Imaging",
+  "type": "journal-article",
+  "authors": [
+   "Menze Bjoern H.",
+   "Jakab Andras",
+   "Bauer Stefan",
+   "Kalpathy-Cramer Jayashree",
+   "Farahani Keyvan",
+   "Kirby Justin",
+   "Burren Yuliya",
+   "Porz Nicole"
+  ],
+  "cited_by": 6304,
+  "volume": "34",
+  "issue": "10",
+  "pages": "1993-2024"
+ },
+ "fets": {
+  "status": "ok",
+  "doi": "10.1038/s41467-022-33407-5",
+  "title": "Federated learning enables big data for rare cancer boundary detection",
+  "year": 2022,
+  "container": "Nature Communications",
+  "type": "journal-article",
+  "authors": [
+   "Pati Sarthak",
+   "Baid Ujjwal",
+   "Edwards Brandon",
+   "Sheller Micah",
+   "Wang Shih-Han",
+   "Reina G. Anthony",
+   "Foley Patrick",
+   "Gruzdev Alexey"
+  ],
+  "cited_by": 432,
+  "volume": "13",
+  "issue": "1"
+ },
+ "isles2015": {
+  "status": "ok",
+  "doi": "10.1016/j.media.2016.07.009",
+  "title": "ISLES 2015 - A public evaluation benchmark for ischemic stroke lesion segmentation from multispectral MRI",
+  "year": 2017,
+  "container": "Medical Image Analysis",
+  "type": "journal-article",
+  "authors": [
+   "Maier Oskar",
+   "Menze Bjoern H.",
+   "von der Gablentz Janina",
+   "Häni Levin",
+   "Heinrich Mattias P.",
+   "Liebrand Matthias",
+   "Winzeck Stefan",
+   "Basit Abdul"
+  ],
+  "cited_by": 490,
+  "volume": "35",
+  "pages": "250-269"
+ },
+ "metrics_reloaded": {
+  "status": "ok",
+  "doi": "10.1038/s41592-023-02151-z",
+  "title": "Metrics reloaded: recommendations for image analysis validation",
+  "year": 2024,
+  "container": "Nature Methods",
+  "type": "journal-article",
+  "authors": [
+   "Maier-Hein Lena",
+   "Reinke Annika",
+   "Godau Patrick",
+   "Tizabi Minu D.",
+   "Buettner Florian",
+   "Christodoulou Evangelia",
+   "Glocker Ben",
+   "Isensee Fabian"
+  ],
+  "cited_by": 580,
+  "volume": "21",
+  "issue": "2",
+  "pages": "195-212"
+ },
+ "smunet": {
+  "status": "ok",
+  "arxiv_id": "2204.02961",
+  "doi": "10.48550/arXiv.2204.02961",
+  "title": "SMU-Net: Style matching U-Net for brain tumor segmentation with missing modalities",
+  "year": 2022,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Reza Azad",
+   "Nika Khosravi",
+   "Mohammad Dehghanmanshadi",
+   "Julien Cohen-Adad",
+   "Dorit Merhof"
+  ]
+ },
+ "vgg": {
+  "status": "ok",
+  "arxiv_id": "1409.1556",
+  "doi": "10.48550/arXiv.1409.1556",
+  "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+  "year": 2014,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Karen Simonyan",
+   "Andrew Zisserman"
+  ]
+ },
+ "attention_unet": {
+  "status": "ok",
+  "arxiv_id": "1804.03999",
+  "doi": "10.48550/arXiv.1804.03999",
+  "title": "Attention U-Net: Learning Where to Look for the Pancreas",
+  "year": 2018,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Ozan Oktay",
+   "Jo Schlemper",
+   "Loic Le Folgoc",
+   "Matthew Lee",
+   "Mattias Heinrich",
+   "Kazunari Misawa",
+   "Kensaku Mori",
+   "Steven McDonagh"
+  ]
+ },
+ "vit": {
+  "status": "ok",
+  "arxiv_id": "2010.11929",
+  "doi": "10.48550/arXiv.2010.11929",
+  "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+  "year": 2020,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Alexey Dosovitskiy",
+   "Lucas Beyer",
+   "Alexander Kolesnikov",
+   "Dirk Weissenborn",
+   "Xiaohua Zhai",
+   "Thomas Unterthiner",
+   "Mostafa Dehghani",
+   "Matthias Minderer"
+  ]
+ },
+ "nnformer": {
+  "status": "ok",
+  "arxiv_id": "2109.03201",
+  "doi": "10.48550/arXiv.2109.03201",
+  "title": "nnFormer: Interleaved Transformer for Volumetric Segmentation",
+  "year": 2021,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Hong-Yu Zhou",
+   "Jiansen Guo",
+   "Yinghao Zhang",
+   "Lequan Yu",
+   "Liansheng Wang",
+   "Yizhou Yu"
+  ]
+ },
+ "mamba": {
+  "status": "ok",
+  "arxiv_id": "2312.00752",
+  "doi": "10.48550/arXiv.2312.00752",
+  "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "year": 2023,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Albert Gu",
+   "Tri Dao"
+  ]
+ },
+ "umamba": {
+  "status": "ok",
+  "arxiv_id": "2401.04722",
+  "doi": "10.48550/arXiv.2401.04722",
+  "title": "U-Mamba: Enhancing Long-range Dependency for Biomedical Image Segmentation",
+  "year": 2024,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Jun Ma",
+   "Feifei Li",
+   "Bo Wang"
+  ]
+ },
+ "mambaunet": {
+  "status": "ok",
+  "arxiv_id": "2402.05079",
+  "doi": "10.48550/arXiv.2402.05079",
+  "title": "Mamba-UNet: UNet-Like Pure Visual Mamba for Medical Image Segmentation",
+  "year": 2024,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Ziyang Wang",
+   "Jian-Qing Zheng",
+   "Yichi Zhang",
+   "Ge Cui",
+   "Lei Li"
+  ]
+ },
+ "sammed3d": {
+  "status": "ok",
+  "arxiv_id": "2310.15161",
+  "doi": "10.48550/arXiv.2310.15161",
+  "title": "SAM-Med3D: Towards General-purpose Segmentation Models for Volumetric Medical Images",
+  "year": 2023,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Haoyu Wang",
+   "Sizheng Guo",
+   "Jin Ye",
+   "Zhongying Deng",
+   "Junlong Cheng",
+   "Tianbin Li",
+   "Jianpin Chen",
+   "Yanzhou Su"
+  ]
+ },
+ "medicalnet": {
+  "status": "ok",
+  "arxiv_id": "1904.00625",
+  "doi": "10.48550/arXiv.1904.00625",
+  "title": "Med3D: Transfer Learning for 3D Medical Image Analysis",
+  "year": 2019,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Sihong Chen",
+   "Kai Ma",
+   "Yefeng Zheng"
+  ]
+ },
+ "brats_bakas": {
+  "status": "ok",
+  "arxiv_id": "1811.02629",
+  "doi": "10.48550/arXiv.1811.02629",
+  "title": "Identifying the Best Machine Learning Algorithms for Brain Tumor Segmentation, Progression Assessment, and Overall Survival Prediction in the BRATS Challenge",
+  "year": 2018,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Spyridon Bakas",
+   "Mauricio Reyes",
+   "Andras Jakab",
+   "Stefan Bauer",
+   "Markus Rempfler",
+   "Alessandro Crimi",
+   "Russell Takeshi Shinohara",
+   "Christoph Berger"
+  ]
+ },
+ "brats2021_baid": {
+  "status": "ok",
+  "arxiv_id": "2107.02314",
+  "doi": "10.48550/arXiv.2107.02314",
+  "title": "The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmentation and Radiogenomic Classification",
+  "year": 2021,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Ujjwal Baid",
+   "Satyam Ghodasara",
+   "Suyash Mohan",
+   "Michel Bilello",
+   "Evan Calabrese",
+   "Errol Colak",
+   "Keyvan Farahani",
+   "Jayashree Kalpathy-Cramer"
+  ]
+ },
+ "msd": {
+  "status": "ok",
+  "arxiv_id": "1902.09063",
+  "doi": "10.48550/arXiv.1902.09063",
+  "title": "A large annotated medical image dataset for the development and evaluation of segmentation algorithms",
+  "year": 2019,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Amber L. Simpson",
+   "Michela Antonelli",
+   "Spyridon Bakas",
+   "Michel Bilello",
+   "Keyvan Farahani",
+   "Bram van Ginneken",
+   "Annette Kopp-Schneider",
+   "Bennett A. Landman"
+  ]
+ },
+ "monai": {
+  "status": "ok",
+  "arxiv_id": "2211.02701",
+  "doi": "10.48550/arXiv.2211.02701",
+  "title": "MONAI: An open-source framework for deep learning in healthcare",
+  "year": 2022,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "M. Jorge Cardoso",
+   "Wenqi Li",
+   "Richard Brown",
+   "Nic Ma",
+   "Eric Kerfoot",
+   "Yiheng Wang",
+   "Benjamin Murrey",
+   "Andriy Myronenko"
+  ]
+ },
+ "segresnet": {
+  "status": "ok",
+  "doi": "10.1007/978-3-030-11726-9_28",
+  "title": "3D MRI Brain Tumor Segmentation Using Autoencoder Regularization",
+  "year": 2019,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Myronenko Andriy"
+  ],
+  "pages": "311-320"
+ },
+ "kiunet": {
+  "status": "ok",
+  "doi": "10.1007/978-3-030-59719-1_36",
+  "title": "KiU-Net: Towards Accurate Segmentation of Biomedical Images Using Over-Complete Representations",
+  "year": 2020,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Valanarasu Jeya Maria Jose",
+   "Sindagi Vishwanath A.",
+   "Hacihaliloglu Ilker",
+   "Patel Vishal M."
+  ],
+  "pages": "363-373"
+ },
+ "unetpp": {
+  "status": "ok",
+  "doi": "10.1007/978-3-030-00889-5_1",
+  "title": "UNet++: A Nested U-Net Architecture for Medical Image Segmentation",
+  "year": 2018,
+  "container": "Lecture Notes in Computer Science",
+  "type": "book-chapter",
+  "authors": [
+   "Zhou Zongwei",
+   "Rahman Siddiquee Md Mahfuzur",
+   "Tajbakhsh Nima",
+   "Liang Jianming"
+  ],
+  "pages": "3-11"
+ },
+ "convnext": {
+  "status": "ok",
+  "doi": "10.1109/cvpr52688.2022.01167",
+  "title": "A ConvNet for the 2020s",
+  "year": 2022,
+  "container": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "type": "proceedings-article",
+  "authors": [
+   "Liu Zhuang",
+   "Mao Hanzi",
+   "Wu Chao-Yuan",
+   "Feichtenhofer Christoph",
+   "Darrell Trevor",
+   "Xie Saining"
+  ],
+  "pages": "11966-11976"
+ },
+ "swinunet": {
+  "status": "ok",
+  "arxiv_id": "2105.05537",
+  "doi": "10.48550/arXiv.2105.05537",
+  "title": "Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation",
+  "year": 2021,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Hu Cao",
+   "Yueyue Wang",
+   "Joy Chen",
+   "Dongsheng Jiang",
+   "Xiaopeng Zhang",
+   "Qi Tian",
+   "Manning Wang"
+  ]
+ },
+ "missformer": {
+  "status": "ok",
+  "arxiv_id": "2109.07162",
+  "doi": "10.48550/arXiv.2109.07162",
+  "title": "MISSFormer: An Effective Medical Image Segmentation Transformer",
+  "year": 2021,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Xiaohong Huang",
+   "Zhifang Deng",
+   "Dandan Li",
+   "Xueguang Yuan"
+  ]
+ },
+ "uxnet3d": {
+  "status": "ok",
+  "arxiv_id": "2209.15076",
+  "doi": "10.48550/arXiv.2209.15076",
+  "title": "3D UX-Net: A Large Kernel Volumetric ConvNet Modernizing Hierarchical Transformer for Medical Image Segmentation",
+  "year": 2022,
+  "container": "arXiv preprint",
+  "type": "posted-content",
+  "authors": [
+   "Ho Hin Lee",
+   "Shunxing Bao",
+   "Yuankai Huo",
+   "Bennett A. Landman"
+  ]
+ },
+ "mhmamba": {
+  "status": "ok",
+  "type": "posted-content",
+  "arxiv_id": "2605.16464",
+  "title": "MHMamba: Multi-Head Mamba for 3D Brain Tumor Segmentation",
+  "year": 2026,
+  "container": "arXiv",
+  "doi": "10.48550/arXiv.2605.16464",
+  "authors": [
+   "Hanjun Tao",
+   "Hua Wang",
+   "Fan Zhang"
+  ]
+ },
+ "mmrinet": {
+  "status": "ok",
+  "type": "posted-content",
+  "arxiv_id": "2511.12193",
+  "title": "MMRINet: Efficient Mamba-Based Segmentation with Dual-Path Refinement for Low-Resource MRI Analysis",
+  "year": 2025,
+  "container": "arXiv",
+  "doi": "10.48550/arXiv.2511.12193",
+  "authors": [
+   "Abdelrahman Elsayed",
+   "Ahmed Jaheen",
+   "Mohammad Yaqub"
+  ]
+ },
+ "drbd_mamba": {
+  "status": "ok",
+  "type": "posted-content",
+  "arxiv_id": "2510.14383",
+  "title": "DRBD-Mamba for Robust and Efficient Brain Tumor Segmentation with Analytical Insights",
+  "year": 2025,
+  "container": "arXiv",
+  "doi": "10.48550/arXiv.2510.14383",
+  "authors": [
+   "Danish Ali",
+   "Ajmal Mian",
+   "Naveed Akhtar",
+   "Ghulam Mubashar Hassan"
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1812 678" width="1812" height="678">
+<style>
+text { font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+</style>
+<rect width="1812" height="678" fill="#ffffff"/>
+<g id="panel-a">
+<text x="40" y="46" font-size="21" font-weight="600" fill="#111827">(a) CNN：固定核局部加权</text>
+<text x="40" y="80" font-size="17" fill="#6b7280">感受野有限，O(k²) 邻域</text>
+<rect x="236" y="306" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="288" y="306" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="340" y="306" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="236" y="358" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="288" y="358" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="340" y="358" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="236" y="410" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="288" y="410" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<rect x="340" y="410" width="52" height="52" fill="#0072B2" fill-opacity="0.22" stroke="none" stroke-width="0"/>
+<line x1="80" y1="150" x2="548" y2="150" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="150" x2="80" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="202" x2="548" y2="202" stroke="#d1d5db" stroke-width="1"/>
+<line x1="132" y1="150" x2="132" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="254" x2="548" y2="254" stroke="#d1d5db" stroke-width="1"/>
+<line x1="184" y1="150" x2="184" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="306" x2="548" y2="306" stroke="#d1d5db" stroke-width="1"/>
+<line x1="236" y1="150" x2="236" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="358" x2="548" y2="358" stroke="#d1d5db" stroke-width="1"/>
+<line x1="288" y1="150" x2="288" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="410" x2="548" y2="410" stroke="#d1d5db" stroke-width="1"/>
+<line x1="340" y1="150" x2="340" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="462" x2="548" y2="462" stroke="#d1d5db" stroke-width="1"/>
+<line x1="392" y1="150" x2="392" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="514" x2="548" y2="514" stroke="#d1d5db" stroke-width="1"/>
+<line x1="444" y1="150" x2="444" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="566" x2="548" y2="566" stroke="#d1d5db" stroke-width="1"/>
+<line x1="496" y1="150" x2="496" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="80" y1="618" x2="548" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="548" y1="150" x2="548" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<rect x="288" y="358" width="52" height="52" fill="#0072B2" fill-opacity="0.95" stroke="#ffffff" stroke-width="2"/>
+<text x="314.0" y="652" font-size="15" text-anchor="middle" fill="#6b7280">3×3(×3) 卷积核在体素邻域内加权求和</text>
+</g>
+<g id="panel-b">
+<text x="632" y="46" font-size="21" font-weight="600" fill="#111827">(b) Transformer：全局注意力</text>
+<text x="632" y="80" font-size="17" fill="#6b7280">任意两体素直接交互，O(n²)</text>
+<line x1="906.0" y1="384.0" x2="698.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="176.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="228.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="280.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="332.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="384.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="436.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="488.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="540.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="698.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="750.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="802.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="854.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="906.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="958.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1010.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1062.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="906.0" y1="384.0" x2="1114.0" y2="592.0" stroke="#E69F00" stroke-width="1" stroke-opacity="0.28"/>
+<line x1="672" y1="150" x2="1140" y2="150" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="150" x2="672" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="202" x2="1140" y2="202" stroke="#d1d5db" stroke-width="1"/>
+<line x1="724" y1="150" x2="724" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="254" x2="1140" y2="254" stroke="#d1d5db" stroke-width="1"/>
+<line x1="776" y1="150" x2="776" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="306" x2="1140" y2="306" stroke="#d1d5db" stroke-width="1"/>
+<line x1="828" y1="150" x2="828" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="358" x2="1140" y2="358" stroke="#d1d5db" stroke-width="1"/>
+<line x1="880" y1="150" x2="880" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="410" x2="1140" y2="410" stroke="#d1d5db" stroke-width="1"/>
+<line x1="932" y1="150" x2="932" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="462" x2="1140" y2="462" stroke="#d1d5db" stroke-width="1"/>
+<line x1="984" y1="150" x2="984" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="514" x2="1140" y2="514" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1036" y1="150" x2="1036" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="566" x2="1140" y2="566" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1088" y1="150" x2="1088" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="672" y1="618" x2="1140" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1140" y1="150" x2="1140" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<rect x="880" y="358" width="52" height="52" fill="#E69F00" fill-opacity="0.95" stroke="#ffffff" stroke-width="2"/>
+<text x="906.0" y="652" font-size="15" text-anchor="middle" fill="#6b7280">中心体素与全体素计算注意力权重</text>
+</g>
+<g id="panel-c">
+<text x="1224" y="46" font-size="21" font-weight="600" fill="#111827">(c) Mamba：序列化扫描</text>
+<text x="1224" y="80" font-size="17" fill="#6b7280">上下文压缩进递归状态，O(n)</text>
+<line x1="1264" y1="150" x2="1732" y2="150" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="150" x2="1264" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="202" x2="1732" y2="202" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1316" y1="150" x2="1316" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="254" x2="1732" y2="254" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1368" y1="150" x2="1368" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="306" x2="1732" y2="306" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1420" y1="150" x2="1420" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="358" x2="1732" y2="358" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1472" y1="150" x2="1472" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="410" x2="1732" y2="410" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1524" y1="150" x2="1524" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="462" x2="1732" y2="462" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1576" y1="150" x2="1576" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="514" x2="1732" y2="514" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1628" y1="150" x2="1628" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="566" x2="1732" y2="566" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1680" y1="150" x2="1680" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1264" y1="618" x2="1732" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<line x1="1732" y1="150" x2="1732" y2="618" stroke="#d1d5db" stroke-width="1"/>
+<path d="M 1290.0 176.0 L 1342.0 176.0 L 1394.0 176.0 L 1446.0 176.0 L 1498.0 176.0 L 1550.0 176.0 L 1602.0 176.0 L 1654.0 176.0 L 1706.0 176.0 L 1706.0 228.0 L 1654.0 228.0 L 1602.0 228.0 L 1550.0 228.0 L 1498.0 228.0 L 1446.0 228.0 L 1394.0 228.0 L 1342.0 228.0 L 1290.0 228.0 L 1290.0 280.0 L 1342.0 280.0 L 1394.0 280.0 L 1446.0 280.0 L 1498.0 280.0 L 1550.0 280.0 L 1602.0 280.0 L 1654.0 280.0 L 1706.0 280.0 L 1706.0 332.0 L 1654.0 332.0 L 1602.0 332.0 L 1550.0 332.0 L 1498.0 332.0 L 1446.0 332.0 L 1394.0 332.0 L 1342.0 332.0 L 1290.0 332.0 L 1290.0 384.0 L 1342.0 384.0 L 1394.0 384.0 L 1446.0 384.0 L 1498.0 384.0 L 1550.0 384.0 L 1602.0 384.0 L 1654.0 384.0 L 1706.0 384.0 L 1706.0 436.0 L 1654.0 436.0 L 1602.0 436.0 L 1550.0 436.0 L 1498.0 436.0 L 1446.0 436.0 L 1394.0 436.0 L 1342.0 436.0 L 1290.0 436.0 L 1290.0 488.0 L 1342.0 488.0 L 1394.0 488.0 L 1446.0 488.0 L 1498.0 488.0 L 1550.0 488.0 L 1602.0 488.0 L 1654.0 488.0 L 1706.0 488.0 L 1706.0 540.0 L 1654.0 540.0 L 1602.0 540.0 L 1550.0 540.0 L 1498.0 540.0 L 1446.0 540.0 L 1394.0 540.0 L 1342.0 540.0 L 1290.0 540.0 L 1290.0 592.0 L 1342.0 592.0 L 1394.0 592.0 L 1446.0 592.0 L 1498.0 592.0 L 1550.0 592.0 L 1602.0 592.0 L 1654.0 592.0 L 1706.0 592.0" fill="none" stroke="#009E73" stroke-width="2.4" stroke-linejoin="round" stroke-opacity="0.85"/>
+<polygon points="1707.0,586.0 1707.0,598.0 1719.0,592.0" fill="#009E73"/>
+<circle cx="1290.0" cy="176.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1706.0" cy="176.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1290.0" cy="228.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1706.0" cy="280.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1290.0" cy="332.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1706.0" cy="384.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1290.0" cy="436.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1706.0" cy="488.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1290.0" cy="540.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1706.0" cy="592.0" r="5.5" fill="#009E73" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1498.0" y="652" font-size="15" text-anchor="middle" fill="#6b7280">体素按蛇形顺序扫描，递归状态 h<tspan baseline-shift="sub" font-size="11">t</tspan> 逐步传递</text>
+</g>
+</svg>

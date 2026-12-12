@@ -1,0 +1,538 @@
+{
+ "schema_version": 1,
+ "mode": "architecture",
+ "style": 1,
+ "quality_profile": "showcase",
+ "text_policy": "strict",
+ "width": 1672,
+ "height": 996,
+ "title": "",
+ "nodes": [
+  {
+   "id": "root",
+   "kind": "rect",
+   "x": 666.0,
+   "y": 40,
+   "width": 340,
+   "height": 56,
+   "label": "脑肿瘤分割骨干网络",
+   "fill": "#333333",
+   "stroke": "#333333",
+   "flat": true
+  },
+  {
+   "id": "head-cnn",
+   "kind": "rect",
+   "x": 80.0,
+   "y": 150,
+   "width": 300,
+   "height": 54,
+   "label": "CNN 骨干",
+   "fill": "#0072B2",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-0",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 252,
+   "width": 340,
+   "height": 44,
+   "label": "U-Net (2015)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-1",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 340,
+   "width": 340,
+   "height": 44,
+   "label": "3D U-Net / V-Net (2016)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-2",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 428,
+   "width": 340,
+   "height": 44,
+   "label": "DeepMedic (2017)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-3",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 516,
+   "width": 340,
+   "height": 44,
+   "label": "UNet++ / SegResNet (2018)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-4",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 604,
+   "width": 340,
+   "height": 44,
+   "label": "KiU-Net (2020)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-5",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 692,
+   "width": 340,
+   "height": 44,
+   "label": "nnU-Net (2021)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-6",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 780,
+   "width": 340,
+   "height": 44,
+   "label": "3D UX-Net (2022)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "cnn-7",
+   "kind": "rect",
+   "x": 60.0,
+   "y": 868,
+   "width": 340,
+   "height": 44,
+   "label": "MedNeXt (2023)",
+   "fill": "#ffffff",
+   "stroke": "#0072B2",
+   "flat": true
+  },
+  {
+   "id": "head-tf",
+   "kind": "rect",
+   "x": 484.0,
+   "y": 150,
+   "width": 300,
+   "height": 54,
+   "label": "Transformer 骨干",
+   "fill": "#E69F00",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "tf-0",
+   "kind": "rect",
+   "x": 464.0,
+   "y": 252,
+   "width": 340,
+   "height": 44,
+   "label": "Swin-Unet / MISSFormer (2021)",
+   "fill": "#ffffff",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "tf-1",
+   "kind": "rect",
+   "x": 464.0,
+   "y": 340,
+   "width": 340,
+   "height": 44,
+   "label": "TransBTS / nnFormer (2021)",
+   "fill": "#ffffff",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "tf-2",
+   "kind": "rect",
+   "x": 464.0,
+   "y": 428,
+   "width": 340,
+   "height": 44,
+   "label": "CoTr (2021)",
+   "fill": "#ffffff",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "tf-3",
+   "kind": "rect",
+   "x": 464.0,
+   "y": 516,
+   "width": 340,
+   "height": 44,
+   "label": "UNETR (2022)",
+   "fill": "#ffffff",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "tf-4",
+   "kind": "rect",
+   "x": 464.0,
+   "y": 604,
+   "width": 340,
+   "height": 44,
+   "label": "SwinUNETR (2022)",
+   "fill": "#ffffff",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "tf-5",
+   "kind": "rect",
+   "x": 464.0,
+   "y": 692,
+   "width": 340,
+   "height": 44,
+   "label": "UNETR++ (2024)",
+   "fill": "#ffffff",
+   "stroke": "#E69F00",
+   "flat": true
+  },
+  {
+   "id": "head-mamba",
+   "kind": "rect",
+   "x": 888.0,
+   "y": 150,
+   "width": 300,
+   "height": 54,
+   "label": "Mamba 骨干",
+   "fill": "#009E73",
+   "stroke": "#009E73",
+   "flat": true
+  },
+  {
+   "id": "mamba-0",
+   "kind": "rect",
+   "x": 868.0,
+   "y": 252,
+   "width": 340,
+   "height": 44,
+   "label": "U-Mamba (2024)",
+   "fill": "#ffffff",
+   "stroke": "#009E73",
+   "flat": true
+  },
+  {
+   "id": "mamba-1",
+   "kind": "rect",
+   "x": 868.0,
+   "y": 340,
+   "width": 340,
+   "height": 44,
+   "label": "SegMamba (2024)",
+   "fill": "#ffffff",
+   "stroke": "#009E73",
+   "flat": true
+  },
+  {
+   "id": "mamba-2",
+   "kind": "rect",
+   "x": 868.0,
+   "y": 428,
+   "width": 340,
+   "height": 44,
+   "label": "Mamba-UNet (2024)",
+   "fill": "#ffffff",
+   "stroke": "#009E73",
+   "flat": true
+  },
+  {
+   "id": "head-fm",
+   "kind": "rect",
+   "x": 1292.0,
+   "y": 150,
+   "width": 300,
+   "height": 54,
+   "label": "基础模型与预训练骨干",
+   "fill": "#CC79A7",
+   "stroke": "#CC79A7",
+   "flat": true
+  },
+  {
+   "id": "fm-0",
+   "kind": "rect",
+   "x": 1272.0,
+   "y": 252,
+   "width": 340,
+   "height": 44,
+   "label": "Med3D / Models Genesis (2019)",
+   "fill": "#ffffff",
+   "stroke": "#CC79A7",
+   "flat": true
+  },
+  {
+   "id": "fm-1",
+   "kind": "rect",
+   "x": 1272.0,
+   "y": 340,
+   "width": 340,
+   "height": 44,
+   "label": "SAM (2023)",
+   "fill": "#ffffff",
+   "stroke": "#CC79A7",
+   "flat": true
+  },
+  {
+   "id": "fm-2",
+   "kind": "rect",
+   "x": 1272.0,
+   "y": 428,
+   "width": 340,
+   "height": 44,
+   "label": "SAM-Med3D (2023)",
+   "fill": "#ffffff",
+   "stroke": "#CC79A7",
+   "flat": true
+  },
+  {
+   "id": "fm-3",
+   "kind": "rect",
+   "x": 1272.0,
+   "y": 516,
+   "width": 340,
+   "height": 44,
+   "label": "MedSAM (2024)",
+   "fill": "#ffffff",
+   "stroke": "#CC79A7",
+   "flat": true
+  }
+ ],
+ "arrows": [
+  {
+   "id": "root-1-cnn",
+   "source": "root",
+   "target": "head-cnn",
+   "source_port": "bottom",
+   "target_port": "top",
+   "corridor_y": [
+    112
+   ],
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e0",
+   "source": "head-cnn",
+   "target": "cnn-0",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e1",
+   "source": "cnn-0",
+   "target": "cnn-1",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e2",
+   "source": "cnn-1",
+   "target": "cnn-2",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e3",
+   "source": "cnn-2",
+   "target": "cnn-3",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e4",
+   "source": "cnn-3",
+   "target": "cnn-4",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e5",
+   "source": "cnn-4",
+   "target": "cnn-5",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e6",
+   "source": "cnn-5",
+   "target": "cnn-6",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "cnn-e7",
+   "source": "cnn-6",
+   "target": "cnn-7",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "root-2-tf",
+   "source": "root",
+   "target": "head-tf",
+   "source_port": "bottom",
+   "target_port": "top",
+   "corridor_y": [
+    124
+   ],
+   "flow": "neutral"
+  },
+  {
+   "id": "tf-e0",
+   "source": "head-tf",
+   "target": "tf-0",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "tf-e1",
+   "source": "tf-0",
+   "target": "tf-1",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "tf-e2",
+   "source": "tf-1",
+   "target": "tf-2",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "tf-e3",
+   "source": "tf-2",
+   "target": "tf-3",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "tf-e4",
+   "source": "tf-3",
+   "target": "tf-4",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "tf-e5",
+   "source": "tf-4",
+   "target": "tf-5",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "root-3-mamba",
+   "source": "root",
+   "target": "head-mamba",
+   "source_port": "bottom",
+   "target_port": "top",
+   "corridor_y": [
+    124
+   ],
+   "flow": "neutral"
+  },
+  {
+   "id": "mamba-e0",
+   "source": "head-mamba",
+   "target": "mamba-0",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "mamba-e1",
+   "source": "mamba-0",
+   "target": "mamba-1",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "mamba-e2",
+   "source": "mamba-1",
+   "target": "mamba-2",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "root-4-fm",
+   "source": "root",
+   "target": "head-fm",
+   "source_port": "bottom",
+   "target_port": "top",
+   "corridor_y": [
+    112
+   ],
+   "flow": "neutral"
+  },
+  {
+   "id": "fm-e0",
+   "source": "head-fm",
+   "target": "fm-0",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "fm-e1",
+   "source": "fm-0",
+   "target": "fm-1",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "fm-e2",
+   "source": "fm-1",
+   "target": "fm-2",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  },
+  {
+   "id": "fm-e3",
+   "source": "fm-2",
+   "target": "fm-3",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "neutral"
+  }
+ ]
+}
